@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <title>Ayaya Laundry</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Font Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    * {
+      font-family: 'Poppins', sans-serif !important;
+    }
+
+    body {
+      scroll-behavior: smooth;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+      url(img/background.jpg);
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      transition: 0.3s;
+    }
+
+    .product-card {
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container">
+    <a class="navbar-brand brand-title fw-bold" href="#">Ayaya Laundry</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero p-5 text-center" style="margin-top:56px;">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Ayaya Laundry</h1>
+    <p class="lead">Laundry Cepat • Bersih • Wangi • Profesional</p>
+
+    <a href="#layanan" class="btn btn-warning btn-lg">
+      Lihat Layanan
+    </a>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section id="layanan" class="container mt-5">
+  <h2 class="text-center mb-4 fw-bold">Layanan Laundry</h2>
+
+  <div class="row text-center">
+
+    <div class="col-md-4 mb-4">
+      <div class="card shadow">
+        <img src="img/lipat_baju.jpg" class="card-img-top" alt="Cuci Lipat">
+        <div class="card-body">
+          <h4>Cuci Lipat</h4>
+          <p>Pakaian bersih, wangi, dan dilipat rapi.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card shadow">
+        <img src="img/setrika_baju.jpg" class="card-img-top" alt="Cuci Setrika">
+        <div class="card-body">
+          <h4>Cuci Setrika</h4>
+          <p>Setrika rapi, licin, langsung siap dipakai.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card shadow">
+        <img src="img/produk.jpg" class="card-img-top" alt="Express 3 Jam">
+        <div class="card-body">
+          <h4>Express 3 Jam</h4>
+          <p>Butuh cepat? Selesai dalam 3 jam!</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="bg-light mt-5 p-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Produk Laundry</h2>
+
+    <div class="row text-center">
+
+      <!-- DETERGEN -->
+      <div class="col-md-4 mb-4">
+        <div class="product-card" data-bs-toggle="modal" data-bs-target="#modalDetergen">
+          <div class="card shadow">
+            <img src="img/detergen.jpg" class="card-img-top" alt="Detergen Premium">
+            <div class="card-body">
+              <h4>Detergen Premium</h4>
+              <p>Membersihkan maksimal, aman untuk semua bahan.</p>
+              <p class="fw-bold">Rp 25.000</p>
+              <button class="btn btn-primary w-100">Beli</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PEWANGI -->
+      <div class="col-md-4 mb-4">
+        <div class="product-card" data-bs-toggle="modal" data-bs-target="#modalPewangi">
+          <div class="card shadow">
+            <img src="img/pewangi.jpg" class="card-img-top" alt="Pewangi Laundry">
+            <div class="card-body">
+              <h4>Pewangi Laundry</h4>
+              <p>Aroma wangi tahan lama hingga 48 jam.</p>
+              <p class="fw-bold">Rp 20.000</p>
+              <button class="btn btn-primary w-100">Beli</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NET BAG -->
+      <div class="col-md-4 mb-4">
+        <div class="product-card" data-bs-toggle="modal" data-bs-target="#modalNetbag">
+          <div class="card shadow">
+            <img src="img/net_bag.jpg" class="card-img-top" alt="Net Bag Laundry">
+            <div class="card-body">
+              <h4>Net Bag Laundry</h4>
+              <p>Melindungi pakaian saat proses pencucian.</p>
+              <p class="fw-bold">Rp 15.000</p>
+              <button class="btn btn-primary w-100">Beli</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+</section>
+
+<!-- MODAL DETAIL PRODUK -->
+<div class="modal fade" id="modalDetergen">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <img src="img/detergen.jpg" class="img-fluid">
+      <div class="p-3">
+        <h3>Detergen Premium</h3>
+        <p>Detergen kualitas tinggi aman untuk semua jenis bahan.</p>
+        <button class="btn btn-primary w-100">Beli Sekarang</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalPewangi">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <img src="img/pewangi.jpg" class="img-fluid">
+      <div class="p-3">
+        <h3>Pewangi Laundry</h3>
+        <p>Aroma super wangi khas bertahan panjang.</p>
+        <button class="btn btn-primary w-100">Beli Sekarang</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalNetbag">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <img src="img/net_bag.jpg" class="img-fluid">
+      <div class="p-3">
+        <h3>Net Bag Laundry</h3>
+        <p>Melindungi pakaian dari kerusakan saat dicuci.</p>
+        <button class="btn btn-primary w-100">Beli Sekarang</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TENTANG -->
+<section id="tentang" class="container mt-5">
+  <div class="row align-items-center">
+
+    <div class="col-md-6">
+      <h2 class="mb-4 fw-bold text-primary">Tentang Ayaya Laundry</h2>
+      <p class="lead">
+        Ayaya Laundry adalah layanan profesional yang mengutamakan kualitas.
+      </p>
+      <p>
+        Tersedia layanan <b class="text-primary">Cuci Lipat</b>, 
+        <b class="text-primary">Cuci Setrika</b>,
+        dan <b class="text-primary">Express 3 Jam</b>.
+      </p>
+      <button class="btn btn-primary px-4 py-2 mt-2">Pelajari Lebih Lanjut</button>
+    </div>
+
+    <div class="col-md-6 text-center">
+      <img src="img/tentang.jpg" class="img-fluid rounded shadow">
+    </div>
+
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="container mt-5 mb-5">
+  <h2 class="text-center mb-4 fw-bold text-primary">Hubungi Kami</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-5">
+      <div class="p-4 shadow rounded bg-white">
+
+        <h4 class="mb-3 fw-bold">Informasi Kontak</h4>
+
+        <p class="mb-2">📍 <b>Alamat:</b> Jl. Gajah Raya No. 5, Indonesia</p>
+        <p class="mb-2">📞 <b>Telepon:</b> 0812-3456-7890</p>
+        <p class="mb-2">✉️ <b>Email:</b> ayayalaundry@gmail.com</p>
+
+        <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-success w-100 mt-3">
+          Chat via WhatsApp
+        </a>
+
+      </div>
+    </div>
+
+    <div class="col-md-7">
+      <div class="shadow rounded overflow-hidden">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.2163635533398!2d110.44301090902508!3d-6.9837737683584065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708cb76c98241f%3A0x6afb73af24d41bf9!2sMasjid%20Agung%20Jawa%20Tengah%20(MAJT)!5e0!3m2!1sid!2sid!4v1765433011759!5m2!1sid!2sid" 
+          width="100%" 
+          height="320" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-md-12">
+      <div class="p-4 shadow rounded bg-white">
+        <h4 class="mb-3 fw-bold">Kirim Pesan</h4>
+
+        <form>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <input type="text" class="form-control" placeholder="Nama Anda" required>
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <input type="email" class="form-control" placeholder="Email Anda" required>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Pesan Anda" required></textarea>
+          </div>
+
+          <button class="btn btn-primary px-4">Kirim</button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center p-3 mt-5">
+  © 2025 Ayaya Laundry | Bootstrap 5
+</footer>
+
+</body>
+</html>
